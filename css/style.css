@@ -1,0 +1,127 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #fff;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: #e23744; /* Zomato red */
+}
+
+header .logo img {
+    height: 40px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+/* Hero Section */
+.hero {
+    background: url("../img/bg.png") center/cover no-repeat;
+    text-align: center;
+    padding: 100px 20px;
+    color: white;
+}
+
+.hero-text {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero input {
+    width: 50%;
+    max-width: 500px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+/* Delivery Info Section */
+.delivery-info {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.delivery-info h2 {
+    font-size: 2rem;
+    color: #e23744;
+    margin-bottom: 15px;
+}
+
+.delivery-info p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #555;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 250px;
+    transition: transform 0.2s ease;
+}
+
+.card img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #e23744;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #666;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #e23744; /* Zomato red */
+    font-size: 0.9rem;
+    color: white; /* White text for contrast */
+}
